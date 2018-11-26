@@ -29,6 +29,7 @@
 ### 1. Генеративный дизайн
 #### Примеры автора
 ##### Processing, Java
+- Динамическое [поле с травой](https://github.com/x-raizor/processing.TransferIntoDigital). Диджитал арт
 - [Симулятор графического напряжения](https://github.com/x-raizor/graphic-tension-simulator)
 
 ##### Nodebox 1, Python
@@ -36,3 +37,8 @@
 
 
 ### 2. Визуализация данных
+- Этот репозиторий с наборами примеров визуализаций на R
+
+## Как со мной связаться
+
+Буду рад вашим вопросам — andrew@ashapiro.ru
