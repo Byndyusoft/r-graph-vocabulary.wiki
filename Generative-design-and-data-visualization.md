@@ -28,16 +28,15 @@
 
 ### 1. Генеративный дизайн
 #### Примеры автора
-##### Processing, Java
-- Динамическое [поле с травой](https://github.com/x-raizor/processing.TransferIntoDigital). Диджитал арт
-- [Симулятор графического напряжения](https://github.com/x-raizor/graphic-tension-simulator)
-
-##### Nodebox 1, Python
-- [Генаративные аватары](https://github.com/x-raizor/generative-avatars)
-
+- Динамическое [поле с травой](https://github.com/x-raizor/processing.TransferIntoDigital). Диджитал арт. Processing, Java
+- [Симулятор графического напряжения](https://github.com/x-raizor/graphic-tension-simulator), p5js + JavaScript
+- [Табло](https://github.com/x-raizor/scoreboard), Processing, Java
+- [Генеративные аватары](https://github.com/x-raizor/generative-avatars), Nodebox 1, Python
+- [Генератор паттернов EveryPixel](https://github.com/x-raizor/epattern)
 
 ### 2. Визуализация данных
-- Этот репозиторий с наборами примеров визуализаций на R
+#### Примеры автора
+- [Этот репозиторий](https://github.com/Byndyusoft/r-graph-vocabulary) с наборами примеров визуализаций на R
 
 ## Как со мной связаться
 
